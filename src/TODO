@@ -1,0 +1,10 @@
+ - Make the objects closest render LAST to ensure the meshes are behind...
+ - optimize FURTHER </3
+ - make a world😭
+
+ OPTIONAL
+ - how to render half visible shapes...
+ - allow differently coloured blocks
+ - collision 💔
+ - gravity 💔
+ - fuck it kinematics
